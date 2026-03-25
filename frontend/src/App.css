@@ -1,0 +1,9 @@
+/* Additional App-specific styles */
+.app {
+  /* Additional app styles if needed */
+}
+
+.app.dragging {
+  outline: 3px dashed var(--accent);
+  outline-offset: -3px;
+}

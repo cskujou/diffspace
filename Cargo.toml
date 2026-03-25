@@ -3,7 +3,7 @@ name = "diffspace"
 version = "0.1.0"
 edition = "2021"
 description = "A local text and directory comparison tool with web UI"
-authors = ["Diffspace Team"]
+authors = ["KuJou"]
 license = "MIT"
 
 [dependencies]
